@@ -1,0 +1,18 @@
+# Create two branches 
+git branch feature-course 
+git branch feature-event 
+# Implement each feature 
+Switch to each branch, add feature, commit: 
+git checkout feature-course 
+# make changes 
+git commit -am "Implemented Course Registration feature" 
+git checkout feature-event 
+# make changes 
+git commit -am "Implemented Event Calendar feature" 
+# Merge both into main 
+git checkout main 
+git merge feature-course 
+git merge feature-event 
+# Merge conflict resolution  
+git add . 
+git commit -m "Resolved merge conflicts & merged both features"
